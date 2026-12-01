@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 128" width="312" height="128" fill="none" role="img" aria-label="RBM TAX Consulting">
+  <!-- Nested geometric diamond mark -->
+  <g stroke-linejoin="miter">
+    <polygon points="62,22 104,64 62,106 20,64" stroke="#7d6b42" stroke-width="1.8" />
+    <polygon points="62,29 97,64 62,99 27,64" stroke="#b39551" stroke-width="1.8" />
+    <polygon points="62,36 90,64 62,92 34,64" stroke="#dfca92" stroke-width="2" />
+  </g>
+
+  <!-- RBM geometric wordmark (thin stroke paths for OS-independent rendering) -->
+  <g stroke="#e3d8bc" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="round">
+    <!-- R -->
+    <path d="M122 80 V28 H141 C150 28 156 33 156 41.5 C156 50 150 55 141 55 H122" />
+    <path d="M139 55 L157 80" stroke-linecap="butt" />
+
+    <!-- B -->
+    <path d="M172 80 V28 H190 C198 28 204 32.5 204 40 C204 47.5 198 52 190 52 H172" />
+    <path d="M172 52 H192 C201 52 207 57 207 66 C207 75 201 80 192 80 H172" />
+
+    <!-- M -->
+    <path d="M222 80 V28 L250 76 L278 28 V80" />
+  </g>
+
+  <!-- TAX CONSULTING subtitle -->
+  <text x="200" y="102" text-anchor="middle" fill="#c6aa67" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" letter-spacing="4.2">TAX CONSULTING</text>
+</svg>
