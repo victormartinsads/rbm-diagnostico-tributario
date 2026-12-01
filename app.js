@@ -584,10 +584,6 @@
       </div>
       <p class="result-footnote">Simulação sem entrada, parcelas, juros futuros ou honorários. O percentual não foi inferido do perfil cadastral e não representa aprovação ou garantia de desconto.</p>
       <p class="protocol">Protocolo: ${escapeHtml(state.protocolId)}</p>
-      <div class="result-tools">
-        <button type="button" class="text-button" id="btn-replay-anim">Rever animação</button>
-        <button type="button" class="text-button" id="btn-print-pdf">Salvar resumo em PDF</button>
-      </div>
     `;
   }
 
@@ -832,16 +828,6 @@
     }
 
     if (state.view === 'result') {
-      document.getElementById('btn-replay-anim')?.addEventListener('click', () => {
-        state.calcProgress = 0;
-        state.view = 'calculating';
-        render(true);
-        beginCalculation();
-      });
-      document.getElementById('btn-print-pdf')?.addEventListener('click', () => {
-        window.print();
-      });
-
       const debt = Number(state.answers.debt) || 0;
       const discountAmount = Math.round((debt * CONFIG.discountRate) / 100);
       animateResultNumbers(debt, discountAmount, debt - discountAmount);

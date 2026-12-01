@@ -831,13 +831,20 @@ footer > button {
 }
 
 .contact-highlight {
-  background: linear-gradient(110deg, #a48743, #d0b46f, #a48743) 0 0 / 200% 100%;
+  color: #fff;
+  background: linear-gradient(110deg, #128c45, #25d366, #128c45) 0 0 / 200% 100%;
   gap: 12px;
   min-height: 68px;
   padding: 20px 24px;
   font-size: 16px;
   animation: 3s ease-in-out 2 cta-glow;
-  box-shadow: 0 8px 30px #b3955120;
+  box-shadow: 0 8px 30px #25d3662b;
+}
+
+.contact-highlight:hover:not(:disabled) {
+  background: #1fb858;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 34px #25d36640;
 }
 
 .contact-highlight svg {
@@ -884,16 +891,9 @@ footer > button {
   overflow-wrap: anywhere;
   text-align: center;
   color: #aa9c7e;
-  margin: 20px 0;
+  margin: 20px 0 0;
   font-size: 12px;
   line-height: 1.7;
-}
-
-.result-tools {
-  justify-content: center;
-  gap: 24px;
-  margin: 15px 0;
-  display: flex;
 }
 
 /* Calculation Animation Card */
@@ -1131,7 +1131,7 @@ footer > button {
 @keyframes cta-glow {
   50% {
     background-position: 100% 0;
-    box-shadow: 0 8px 35px #b3955140;
+    box-shadow: 0 8px 35px #25d36648;
   }
 }
 
@@ -1437,14 +1437,6 @@ footer > button {
     font-size: 14px;
   }
 
-  .result-tools {
-    gap: 18px;
-  }
-
-  .result-tools button {
-    font-size: 12px;
-  }
-
   .calculation-label {
     letter-spacing: 1.5px;
     font-size: 11px;
@@ -1567,7 +1559,7 @@ footer > button {
 
 @media print {
   .header, .progress, .flow-top, .flow-bottom, footer, .next-step, .text-button, .modal,
-  .contact-highlight, .cta-caption, .result-tools {
+  .contact-highlight, .cta-caption {
     display: none !important;
   }
 
